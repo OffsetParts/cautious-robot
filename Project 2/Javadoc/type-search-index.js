@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"<Unnamed>","l":"Boat"},{"p":"<Unnamed>","l":"BoatType"},{"p":"<Unnamed>","l":"FleetManagementSystem"}];updateSearchResults();
